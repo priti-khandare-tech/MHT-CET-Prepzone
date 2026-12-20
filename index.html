@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Practice Physics, Chemistry, Mathematics and Biology quizzes for MHT-CET preparation.">
+
+    <title>MHT-CET PrepZone</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- HEADER AND NAVIGATION -->
+    <header class="site-header">
+
+        <a class="brand" href="#home" onclick="goHome(); return false;">
+            <span class="brand-mark">P</span>
+            <span>MHT-CET <strong>PrepZone</strong></span>
+        </a>
+
+        <nav aria-label="Main navigation">
+            <a href="#home" onclick="goHome(); return false;">Home</a>
+            <a href="#about" onclick="showAbout(); return false;">About</a>
+            <a href="#student" onclick="showStudentForm(); return false;">Explore Quizzes</a>
+            <a href="#results" onclick="showResults(); return false;">Results</a>
+        </nav>
+
+    </header>
+
+
+    <main>
+
+        <!-- HOME SECTION -->
+        <section id="home" class="hero view-section">
+
+            <div class="hero-content">
+
+                <span class="eyebrow">
+                    <span class="live-dot"></span>
+                    YOUR CET PRACTICE SPACE
+                </span>
+
+                <h1>
+                    Prepare smarter.<br>
+                    <span>Perform better.</span>
+                </h1>
+
+                <p>
+                    Build confidence one question at a time
+                    with subject-wise MHT-CET practice quizzes.
+                </p>
+
+                <button class="primary-button"
+                    type="button"
+                    onclick="showStudentForm()">
+
+                    Start Practising
+                    <span aria-hidden="true">→</span>
+
+                </button>
+
+                <div class="hero-note">
+                    <span>✓</span> Timed practice
+                    <span>✓</span> Instant score
+                    <span>✓</span> Four subjects
+                </div>
+
+            </div>
+
+            <div class="hero-floating-card">
+
+                <span class="floating-icon">✦</span>
+
+                <div>
+                    <strong>Ready when you are</strong>
+                    <small>Your next practice session starts here.</small>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ABOUT SECTION -->
+        <section id="about" class="section about-section view-section">
+
+            <div class="section-heading">
+
+                <span class="eyebrow">ABOUT PREPZONE</span>
+
+                <h2>
+                    A focused space for your
+                    <span>next big step.</span>
+                </h2>
+
+                <p>
+                    MHT-CET PrepZone is an online quiz website
+                    designed for students preparing for the
+                    MHT-CET examination. It offers subject-wise
+                    practice tests to help students revise
+                    concepts and check their progress.
+                </p>
+
+            </div>
+
+            <div class="about-stats">
+
+                <div>
+                    <strong>04</strong>
+                    <span>Practice subjects</span>
+                </div>
+
+                <div>
+                    <strong>10</strong>
+                    <span>Questions per quiz</span>
+                </div>
+
+                <div>
+                    <strong>15 min</strong>
+                    <span>Quiz duration</span>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- FEATURES SECTION -->
+        <section id="features" class="section features-section view-section">
+
+            <div class="section-heading">
+
+                <span class="eyebrow">WHY PREPZONE</span>
+
+                <h2>
+                    Everything you need to
+                    <span>practise with focus.</span>
+                </h2>
+
+                <p>
+                    Simple tools to make every practice
+                    session useful.
+                </p>
+
+            </div>
+
+            <div class="feature-container">
+
+                <article class="feature-card">
+                    <span class="feature-icon">◷</span>
+                    <h3>Timed Quizzes</h3>
+                    <p>
+                        Attempt each quiz within a fixed
+                        15-minute time limit.
+                    </p>
+                </article>
+
+                <article class="feature-card">
+                    <span class="feature-icon">✓</span>
+                    <h3>Instant Results</h3>
+                    <p>
+                        See your score and percentage
+                        immediately after submission.
+                    </p>
+                </article>
+
+                <article class="feature-card">
+                    <span class="feature-icon">◎</span>
+                    <h3>Track Your Practice</h3>
+                    <p>
+                        Review your latest completed quiz
+                        result on the Results page.
+                    </p>
+                </article>
+
+                <article class="feature-card">
+                    <span class="feature-icon">✧</span>
+                    <h3>Subject-wise Practice</h3>
+                    <p>
+                        Choose Physics, Chemistry,
+                        Mathematics or Biology.
+                    </p>
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- STUDENT DETAILS SECTION -->
+        <section id="student" class="section form-section view-section hidden">
+
+            <div class="form-card">
+
+                <span class="eyebrow">LET'S GET STARTED</span>
+
+                <h2>Student Details</h2>
+
+                <p>
+                    Enter your details before choosing a subject.
+                </p>
+
+                <label for="studentName">Your name</label>
+
+                <input
+                    type="text"
+                    id="studentName"
+                    placeholder="Enter your name"
+                    autocomplete="name"
+                >
+
+                <label for="studentEmail">Email address</label>
+
+                <input
+                    type="email"
+                    id="studentEmail"
+                    placeholder="Enter your email"
+                    autocomplete="email"
+                >
+
+                <button
+                    class="primary-button"
+                    type="button"
+                    onclick="continueToSubjects()">
+
+                    Continue
+                    <span aria-hidden="true">→</span>
+
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- SUBJECT SELECTION SECTION -->
+        <section id="subjects" class="section subjects-section view-section hidden">
+
+            <div class="section-heading">
+
+                <span class="eyebrow">CHOOSE YOUR CHALLENGE</span>
+
+                <h2>
+                    Select a <span>subject.</span>
+                </h2>
+
+                <p>
+                    Choose one subject to begin your
+                    15-minute practice test.
+                </p>
+
+            </div>
+
+            <div class="subject-container">
+
+                <button
+                    class="subject-card physics-card"
+                    type="button"
+                    onclick="startQuiz('Physics')">
+
+                    <span class="subject-number">01</span>
+                    <strong>Physics</strong>
+                    <small>Explore the laws of nature</small>
+                    <span class="subject-arrow">↗</span>
+
+                </button>
+
+
+                <button
+                    class="subject-card chemistry-card"
+                    type="button"
+                    onclick="startQuiz('Chemistry')">
+
+                    <span class="subject-number">02</span>
+                    <strong>Chemistry</strong>
+                    <small>Discover matter and reactions</small>
+                    <span class="subject-arrow">↗</span>
+
+                </button>
+
+
+                <button
+                    class="subject-card maths-card"
+                    type="button"
+                    onclick="startQuiz('Mathematics')">
+
+                    <span class="subject-number">03</span>
+                    <strong>Mathematics</strong>
+                    <small>Put your logic to work</small>
+                    <span class="subject-arrow">↗</span>
+
+                </button>
+
+
+                <button
+                    class="subject-card biology-card"
+                    type="button"
+                    onclick="startQuiz('Biology')">
+
+                    <span class="subject-number">04</span>
+                    <strong>Biology</strong>
+                    <small>Understand the world of life</small>
+                    <span class="subject-arrow">↗</span>
+
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- EXAMINATION SECTION -->
+        <section id="exam" class="section exam-section view-section hidden">
+
+            <div class="exam-top">
+
+                <div>
+
+                    <span class="eyebrow">PRACTICE SESSION</span>
+
+                    <h2 id="subjectTitle">Subject Test</h2>
+
+                    <p>
+                        Student:
+                        <strong id="displayName"></strong>
+                    </p>
+
+                </div>
+
+                <div class="timer-card">
+
+                    <small>TIME REMAINING</small>
+
+                    <strong id="timer">15:00</strong>
+
+                </div>
+
+            </div>
+
+
+            <div class="progress-track">
+                <div id="progressBar"></div>
+            </div>
+
+
+            <p id="questionNumber" class="question-count"></p>
+
+            <h3 id="question" class="question-text"></h3>
+
+            <div id="options" class="options-list"></div>
+
+
+            <div class="exam-buttons">
+
+                <button
+                    class="secondary-button"
+                    type="button"
+                    onclick="previousQuestion()">
+
+                    ← Previous
+
+                </button>
+
+                <button
+                    class="secondary-button"
+                    type="button"
+                    onclick="nextQuestion()">
+
+                    Next →
+
+                </button>
+
+                <button
+                    class="primary-button submit-button"
+                    type="button"
+                    onclick="submitQuiz()">
+
+                    Submit Test
+
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- RESULTS SECTION -->
+        <section id="results" class="section results-section view-section hidden">
+
+            <div class="result-card">
+
+                <span class="result-symbol">✦</span>
+
+                <span class="eyebrow">PRACTICE COMPLETE</span>
+
+                <h2>
+                    Your effort <span>counts.</span>
+                </h2>
+
+                <h3 id="studentResult"></h3>
+
+                <p id="score" class="result-score"></p>
+
+                <p id="percentage" class="result-percentage"></p>
+
+                <button
+                    class="primary-button"
+                    type="button"
+                    onclick="goHome()">
+
+                    Back to Home
+                    <span aria-hidden="true">→</span>
+
+                </button>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer id="footer">
+
+        <a class="brand footer-brand"
+            href="#home"
+            onclick="goHome(); return false;">
+
+            <span class="brand-mark">P</span>
+            <span>MHT-CET <strong>PrepZone</strong></span>
+
+        </a>
+
+        <p>Your Practice. Your Progress. Your CET Journey.</p>
+
+        <p>Contact: prepzone@example.com</p>
+
+        <small>
+            © 2026 MHT-CET PrepZone. All Rights Reserved.
+        </small>
+
+    </footer>
+
+
+    <!-- JAVASCRIPT FILE -->
+    <script src="script.js"></script>
+
+</body>
+</html>
